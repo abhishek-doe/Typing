@@ -1,0 +1,22 @@
+.App {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  white-space: pre;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  gap: 2rem;
+  margin: 2rem;
+}
+
+.word-div {
+  background-color: black;
+  display: flex;
+  padding: 50px;
+  color: white;
+  flex-wrap: wrap;
+}
+h3 {
+  margin: 0;
+}
